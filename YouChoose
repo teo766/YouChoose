@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampCore — Camping Gear Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-green-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-green-800 text-white p-4 shadow">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">🏕️ CampCore</h1>
+      <nav class="space-x-6">
+        <a href="#products" class="hover:underline">Shop</a>
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </nav>
+    </div>
+  </header>  <!-- Hero -->  <section class="bg-[url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee')] bg-cover bg-center h-[60vh] flex items-center justify-center">
+    <div class="bg-black/50 p-8 rounded-2xl text-center text-white">
+      <h2 class="text-4xl font-bold mb-4">Gear Up for the Wild</h2>
+      <p class="mb-6">Everything you need for your next camping adventure</p>
+      <a href="#products" class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded-xl font-semibold">Shop Now</a>
+    </div>
+  </section>  <!-- Products -->  <section id="products" class="max-w-6xl mx-auto py-16 px-4">
+    <h2 class="text-3xl font-bold mb-10 text-center">Featured Gear</h2><div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+  <!-- Product Card -->
+  <div class="bg-white rounded-2xl shadow p-4">
+    <img src="https://images.unsplash.com/photo-1504280390368-3971d5b1c5b2" class="rounded-xl h-48 w-full object-cover" />
+    <h3 class="text-xl font-semibold mt-4">2‑Person Tent</h3>
+    <p class="text-gray-600">Lightweight, waterproof shelter.</p>
+    <p class="font-bold mt-2">$129.99</p>
+    <button class="mt-3 w-full bg-green-600 text-white py-2 rounded-xl hover:bg-green-700">Add to Cart</button>
+  </div>
+
+  <div class="bg-white rounded-2xl shadow p-4">
+    <img src="https://images.unsplash.com/photo-1523419409543-0d0c4d3b5b2b" class="rounded-xl h-48 w-full object-cover" />
+    <h3 class="text-xl font-semibold mt-4">Sleeping Bag</h3>
+    <p class="text-gray-600">Warm down bag for cold nights.</p>
+    <p class="font-bold mt-2">$89.99</p>
+    <button class="mt-3 w-full bg-green-600 text-white py-2 rounded-xl hover:bg-green-700">Add to Cart</button>
+  </div>
+
+  <div class="bg-white rounded-2xl shadow p-4">
+    <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d" class="rounded-xl h-48 w-full object-cover" />
+    <h3 class="text-xl font-semibold mt-4">Camping Stove</h3>
+    <p class="text-gray-600">Compact gas stove for cooking.</p>
+    <p class="font-bold mt-2">$59.99</p>
+    <button class="mt-3 w-full bg-green-600 text-white py-2 rounded-xl hover:bg-green-700">Add to Cart</button>
+  </div>
+
+  <div class="bg-white rounded-2xl shadow p-4">
+    <img src="https://images.unsplash.com/photo-1504280390368-361c6d9f38f4" class="rounded-xl h-48 w-full object-cover" />
+    <h3 class="text-xl font-semibold mt-4">LED Lantern</h3>
+    <p class="text-gray-600">Bright rechargeable light.</p>
+    <p class="font-bold mt-2">$29.99</p>
+    <button class="mt-3 w-full bg-green-600 text-white py-2 rounded-xl hover:bg-green-700">Add to Cart</button>
+  </div>
+
+  <div class="bg-white rounded-2xl shadow p-4">
+    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" class="rounded-xl h-48 w-full object-cover" />
+    <h3 class="text-xl font-semibold mt-4">Hiking Backpack</h3>
+    <p class="text-gray-600">Durable 50L travel pack.</p>
+    <p class="font-bold mt-2">$149.99</p>
+    <button class="mt-3 w-full bg-green-600 text-white py-2 rounded-xl hover:bg-green-700">Add to Cart</button>
+  </div>
+
+  <div class="bg-white rounded-2xl shadow p-4">
+    <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429" class="rounded-xl h-48 w-full object-cover" />
+    <h3 class="text-xl font-semibold mt-4">Camping Chair</h3>
+    <p class="text-gray-600">Foldable and lightweight.</p>
+    <p class="font-bold mt-2">$39.99</p>
+    <button class="mt-3 w-full bg-green-600 text-white py-2 rounded-xl hover:bg-green-700">Add to Cart</button>
+  </div>
+</div>
+
+  </section>  <!-- About -->  <section id="about" class="bg-green-100 py-16 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-4">About CampCore</h2>
+      <p>
+        CampCore provides high‑quality camping gear for outdoor lovers. Whether
+        you're hiking deep into the wilderness or enjoying a weekend at the
+        campground, we have the equipment you can trust.
+      </p>
+    </div>
+  </section>  <!-- Contact -->  <section id="contact" class="max-w-4xl mx-auto py-16 px-4 text-center">
+    <h2 class="text-3xl font-bold mb-4">Contact Us</h2>
+    <p>Email: support@campcore.com</p>
+    <p>Phone: (555) 123‑4567</p>
+  </section>  <!-- Footer -->  <footer class="bg-green-800 text-white text-center p-4">
+    <p>© 2026 CampCore — All rights reserved.</p>
+  </footer>
+</body>
+</html>
